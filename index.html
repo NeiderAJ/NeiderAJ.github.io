@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Neider A. Jiménez, Ph.D. | Physics, AI & Quantitative Research</title>
+  <meta name="description" content="Academic profile of Neider A. Jiménez, Ph.D. Physicist, university lecturer and researcher working on artificial intelligence in education, scientific research and quantitative crypto-finance.">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+  <link rel="manifest" href="favicon/site.webmanifest">
+
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-soft: #eef2f5;
+      --text: #17202a;
+      --muted: #5b6673;
+      --line: #dce2e8;
+      --accent: #174f6b;
+      --accent-strong: #123e54;
+      --max-width: 1120px;
+      --shadow: 0 18px 45px rgba(16, 24, 40, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(calc(100% - 40px), var(--max-width));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(244, 246, 248, 0.93);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(220, 226, 232, 0.9);
+    }
+
+    .nav {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 18px;
+      font-size: 0.93rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .hero {
+      padding: 72px 0 44px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(240px, 0.65fr);
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 800px;
+      font-size: clamp(2.8rem, 6vw, 5.6rem);
+      line-height: 0.98;
+      letter-spacing: -0.055em;
+      font-weight: 760;
+    }
+
+    .hero-role {
+      margin: 24px 0 0;
+      max-width: 760px;
+      font-size: clamp(1.1rem, 2vw, 1.45rem);
+      color: var(--muted);
+    }
+
+    .hero-focus {
+      margin: 18px 0 0;
+      max-width: 780px;
+      font-size: 1rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 9px 15px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 650;
+      box-shadow: 0 4px 16px rgba(16, 24, 40, 0.04);
+    }
+
+    .button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .button:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .portrait-wrap {
+      justify-self: end;
+      width: min(100%, 310px);
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+
+    .availability {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-left: 3px solid var(--accent);
+      background: var(--surface-soft);
+      border-radius: 0 10px 10px 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    main {
+      padding-bottom: 72px;
+    }
+
+    section {
+      scroll-margin-top: 84px;
+      margin-top: 30px;
+      padding: 34px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 8px 28px rgba(16, 24, 40, 0.035);
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 34px;
+      align-items: start;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+    }
+
+    .section-content > :first-child {
+      margin-top: 0;
+    }
+
+    .section-content > :last-child {
+      margin-bottom: 0;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .pill-list li {
+      padding: 8px 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      line-height: 1.35;
+    }
+
+    .card .meta {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline,
+    .publication-list,
+    .writing-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .timeline li,
+    .publication-list li,
+    .writing-list li {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .timeline li:first-child,
+    .publication-list li:first-child,
+    .writing-list li:first-child {
+      padding-top: 0;
+    }
+
+    .timeline li:last-child,
+    .publication-list li:last-child,
+    .writing-list li:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .date {
+      display: inline-block;
+      min-width: 130px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .download {
+      display: inline-block;
+      margin-left: 8px;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    details {
+      margin-top: 18px;
+      border-top: 1px solid var(--line);
+      padding-top: 16px;
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--accent);
+      font-weight: 650;
+    }
+
+    footer {
+      padding: 28px 0 42px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-wrap {
+        justify-self: start;
+        width: min(72vw, 300px);
+      }
+
+      .section-heading {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        width: min(calc(100% - 24px), var(--max-width));
+      }
+
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 12px 0;
+        gap: 8px;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+        gap: 12px;
+      }
+
+      .hero {
+        padding-top: 44px;
+      }
+
+      section {
+        padding: 24px 20px;
+      }
+
+      h1 {
+        font-size: clamp(2.55rem, 14vw, 4rem);
+      }
+
+      .date {
+        display: block;
+        margin-bottom: 4px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">Neider A. Jiménez</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="top" class="container hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Academic profile</p>
+        <h1>Neider A. Jiménez, Ph.D.</h1>
+
+        <p class="hero-role">
+          Physicist · University Lecturer · Researcher
+        </p>
+
+        <p class="hero-focus">
+          Artificial intelligence for education and scientific research,
+          with an additional research interest in quantitative crypto-finance
+          and blockchain analytics.
+        </p>
+
+        <div class="contact-row">
+          <a class="button primary" href="mailto:anyeres.atehortua@udea.edu.co">Email</a>
+          <a class="button" href="https://www.linkedin.com/in/anyeresaj" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button" href="https://github.com/NeiderAJ" target="_blank" rel="noopener">GitHub</a>
+          <a class="button" href="https://scienti.minciencias.gov.co/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0000184713" target="_blank" rel="noopener">CvLAC</a>
+        </div>
+
+        <p class="availability">
+          Interested in postdoctoral and academic opportunities related to AI in education,
+          AI-assisted scientific research, scientific computing and quantitative crypto-finance.
+        </p>
+      </div>
+
+      <div class="portrait-wrap">
+        <img class="portrait" src="foto.png" alt="Portrait of Neider A. Jiménez">
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="about">
+      <div class="section-heading">
+        <h2>About</h2>
+        <div class="section-content">
+          <p class="lead">
+            I am a physicist, university lecturer and researcher with a Ph.D. in Physics.
+            My current work focuses on applications of artificial intelligence in education
+            and scientific research, together with computational approaches to quantitative
+            crypto-finance.
+          </p>
+          <p>
+            My background combines physics, mathematical modelling, scientific computing,
+            university teaching and software development. In education, I experiment with
+            AI-assisted learning activities, conversational tutors, multimodal tools and
+            interactive simulations for university physics.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <div class="section-heading">
+        <h2>Research interests</h2>
+        <div class="section-content">
+          <ul class="pill-list">
+            <li>Artificial Intelligence in Higher Education</li>
+            <li>AI-assisted Scientific Research</li>
+            <li>Scientific Computing</li>
+            <li>Computational Modelling</li>
+            <li>Quantitative Crypto-Finance</li>
+            <li>Blockchain Analytics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-heading">
+        <h2>Selected projects</h2>
+        <div class="section-content">
+          <div class="cards">
+            <article class="card">
+              <h3>Profe 24/7</h3>
+              <p class="meta">AI tutor for Engineering Mechanics</p>
+              <p>
+                Conversational tutor using Gemini File Search for RAG, Socratic dialogue,
+                multimodal analysis of handwritten student work and responses grounded in
+                course-specific academic material.
+              </p>
+              <p>
+                <a href="https://profe24-7-fisica-mec-neiderj.ai.studio/" target="_blank" rel="noopener">
+                  View project →
+                </a>
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>AI in the Classroom</h3>
+              <p class="meta">Physics learning with generative AI</p>
+              <p>
+                Teaching project documenting how university students are guided to use
+                generative AI to create interactive physics simulations as part of the
+                learning process.
+              </p>
+              <p>
+                <a href="https://neideraj.github.io/QuicesIA/" target="_blank" rel="noopener">
+                  View project →
+                </a>
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>QuantHashLab</h3>
+              <p class="meta">Blockchain lab & on-chain analysis</p>
+              <p>
+                Independent initiative focused on blockchain analytics and computational
+                exploration of crypto-financial data.
+              </p>
+              <p>
+                <a href="https://neideraj.github.io/quanthashlab/" target="_blank" rel="noopener">
+                  View project →
+                </a>
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="section-heading">
+        <h2>Publications</h2>
+        <div class="section-content">
+          <ul class="publication-list">
+            <li>
+              <strong>PNUD, Employment Observatory</strong> — 2013.
+              <a href="https://issuu.com/pnudcol/docs/el_mercado_de_trabajo_en_antioquia" target="_blank" rel="noopener">External source</a>
+              <a class="download" href="pdfs/Mercado_de_trabajo_Antioquia.pdf" download>PDF</a>
+            </li>
+            <li>
+              <strong>Non Linear Lorentz Transformation and Doubly Special Relativity</strong> — 2012.
+              <a href="https://arxiv.org/abs/1210.6261" target="_blank" rel="noopener">arXiv</a>
+              <a class="download" href="pdfs/DSR_paper_Arxiv.pdf" download>PDF</a>
+            </li>
+            <li>
+              <strong>Integral modelling of propagation of incident waves in a laterally varying medium</strong> — 2018.
+              <a href="https://doi.org/10.29047/01225383.79" target="_blank" rel="noopener">DOI</a>
+              <a class="download" href="pdfs/Integrales_paper.pdf" download>PDF</a>
+            </li>
+            <li>
+              <strong>Data Analysis applied to Colombian’s Oil-Gas Industry</strong> — 2020.
+              <a href="https://doi.org/10.29047/01225383.163" target="_blank" rel="noopener">DOI</a>
+              <a class="download" href="pdfs/Covariance_Analysis.pdf" download>PDF</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-heading">
+        <h2>Academic experience</h2>
+        <div class="section-content">
+          <ul class="timeline">
+            <li>
+              <span class="date">2007–Present</span>
+              University Lecturer, Physics Institute,
+              <a href="https://www.udea.edu.co/wps/portal/udea/web/inicio/unidades-academicas/ciencias-exactas-naturales/acerca-facultad/institutos/instituto-fisica" target="_blank" rel="noopener">University of Antioquia</a>.
+            </li>
+            <li>
+              <span class="date">2020–2021</span>
+              Lecturer,
+              <a href="https://unal.edu.co" target="_blank" rel="noopener">National University of Colombia</a>.
+            </li>
+            <li>
+              <span class="date">2012–2014</span>
+              Academic Coordinator, Ocean Engineering,
+              <a href="https://www.udea.edu.co/wps/portal/udea/web/inicio/udea-regiones/uraba" target="_blank" rel="noopener">University of Antioquia — Ciencias del Mar</a>.
+            </li>
+            <li>
+              <span class="date">2011–2012</span>
+              Lecturer,
+              <a href="https://www.itm.edu.co" target="_blank" rel="noopener">Instituto Tecnológico Metropolitano</a>.
+            </li>
+          </ul>
+
+          <details>
+            <summary>Entrepreneurial experience</summary>
+            <ul class="timeline" style="margin-top: 16px;">
+              <li>
+                <span class="date">2024–Present</span>
+                Founder, QuantHashLab — Blockchain Lab & On-Chain Analysis.
+              </li>
+              <li>
+                <span class="date">2019–2021</span>
+                Founder & CEO, Inversiones Fraternas S.A.S.
+              </li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-heading">
+        <h2>Education</h2>
+        <div class="section-content">
+          <ul class="timeline">
+            <li>
+              <span class="date">2020</span>
+              <strong>Ph.D. in Physics</strong>, University of Antioquia.
+            </li>
+            <li>
+              <span class="date">2017</span>
+              Research internship,
+              <a href="https://www.fis.ufba.br/" target="_blank" rel="noopener">Universidade Federal da Bahia</a>, Brazil.
+            </li>
+            <li>
+              <span class="date">2011</span>
+              <strong>M.Sc. in Physics</strong>, University of Antioquia.
+            </li>
+            <li>
+              <span class="date">2007</span>
+              <strong>Physicist</strong>, University of Antioquia.
+            </li>
+          </ul>
+
+          <details>
+            <summary>Selected international events and applied courses</summary>
+            <ul class="timeline" style="margin-top: 16px;">
+              <li><span class="date">2015</span>Geophysical inverse problems — Mrinal Kanti Sen.</li>
+              <li><span class="date">2015</span>3D RTM and WWE migration methods — Reynam da Cruz Pestana.</li>
+              <li><span class="date">2014</span>Seismic data analysis with Seismic Unix — Instituto Colombiano del Petróleo.</li>
+              <li><span class="date">2014</span>Joint ICTP-TWAS School — ICTP, Trieste, Italy.</li>
+              <li><span class="date">2014</span>EAGE Educational Tour — Paris, France.</li>
+              <li><span class="date">2010</span>Workshop on Physics and Technology — CERN, Bogotá, Colombia.</li>
+              <li><span class="date">2007</span>International School in Physics Education — Rionegro, Colombia.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="academic-writings">
+      <div class="section-heading">
+        <h2>Academic writings</h2>
+        <div class="section-content">
+          <ul class="writing-list">
+            <li>
+              <strong>2007 · Physics:</strong> Rotating Discs in Special Relativity — presentation.
+              <a class="download" href="pdfs/Pregrado_Thesis_Presentation.pdf" download>PDF</a>
+            </li>
+            <li>
+              <strong>2011 · Mathematics:</strong> Doubly Special Relativity and Group Theory.
+              <a class="download" href="pdfs/MSc_Thesis.pdf" download>PDF</a>
+            </li>
+            <li>
+              <strong>2019 · Data & Computing:</strong> Uncertainty Quantification in FWI, Gradient Descent Methods.
+              <a class="download" href="pdfs/PhD_Thesis.pdf" download>PDF</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Neider A. Jiménez · Academic profile · Updated 2026
+    </div>
+  </footer>
+</body>
+</html>
