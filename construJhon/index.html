@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="Jhon de Jesús Atehortúa Orrego. Maestro albañil con más de 50 años de experiencia en construcción, fontanería, presupuestos y asesoría de obra.">
+  <title>Jhon de Jesús Atehortúa Orrego | Maestro albañil</title>
+  <style>
+    :root {
+      --bg: #f6f5f1;
+      --ink: #222c2a;
+      --muted: #68706b;
+      --accent: #98744c;
+      --green: #25513e;
+      --line: #d9dbd5;
+      --white: #ffffff;
+      --max: 1160px;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+    .shell{max-width:var(--max);margin:0 auto;padding:0 36px}
+    .header{height:90px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}
+    .identity{display:flex;align-items:center;gap:12px}
+    .monogram{display:flex;width:45px;height:45px;align-items:center;justify-content:center;border:1px solid var(--accent);color:var(--accent);font-family:Georgia,"Times New Roman",serif;font-size:19px;letter-spacing:-.07em;flex-shrink:0}
+    .identity-name{font-size:12px;line-height:1.45;letter-spacing:.13em;font-weight:800}
+    .identity-role{display:block;font-size:11px;font-weight:450;letter-spacing:.04em;color:var(--muted);margin-top:2px}
+    .header-side{color:var(--muted);font-size:11px;letter-spacing:.17em;text-transform:uppercase;white-space:nowrap}
+    .hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:7%;padding-top:67px;padding-bottom:95px}
+    .eyebrow{display:flex;align-items:center;gap:13px;text-transform:uppercase;letter-spacing:.17em;font-size:11px;font-weight:700;color:var(--accent);margin:0 0 25px}
+    .eyebrow::before{content:"";width:28px;height:1px;background:var(--accent);display:block;flex-shrink:0}
+    h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(44px,5vw,72px);line-height:1.06;letter-spacing:-.051em;margin:0;max-width:650px}
+    h1 span{display:block}
+    .hero-lead{font-family:Georgia,"Times New Roman",serif;font-size:clamp(21px,2.2vw,28px);line-height:1.27;color:#3a4b43;margin:27px 0 0;letter-spacing:-.018em}
+    .hero-copy{color:var(--muted);font-size:15.8px;line-height:1.8;max-width:500px;margin:18px 0 30px}
+    .whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:13px;background:var(--green);color:var(--white);padding:16px 23px;text-decoration:none;font-size:14px;font-weight:700;border:1px solid var(--green);border-radius:3px;transition:background .2s ease,transform .2s ease;min-height:54px}
+    .whatsapp:hover{background:#193d2e;transform:translateY(-1px)}
+    .whatsapp svg{width:21px;height:21px;flex-shrink:0}
+    .hero-image{position:relative;aspect-ratio:.795/1;min-width:0;max-height:605px;overflow:hidden;background:#4c4137}
+    .hero-image img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 37%}
+    .hero-image::after{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,rgba(12,14,13,.35));pointer-events:none}
+    .photo-label{position:absolute;bottom:25px;left:26px;z-index:1;color:#fff;display:flex;align-items:baseline;gap:12px;text-shadow:0 1px 12px #0007}
+    .photo-label strong{font:400 52px/.9 Georgia,"Times New Roman",serif;letter-spacing:-.05em}
+    .photo-label small{font-size:10px;line-height:1.5;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
+    .section{border-top:1px solid var(--line);padding:67px 0 75px}
+    .section-heading{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:30px;align-items:start}
+    .kicker{text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--accent);margin:10px 0 0}
+    h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(29px,3vw,40px);font-weight:400;letter-spacing:-.035em;line-height:1.15;margin:0}
+    .services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+    .service{padding:26px 18px 6px 0;margin-right:18px;border-right:1px solid var(--line)}
+    .service:last-child{border-right:0;margin-right:0}
+    .service-index{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.1em}
+    h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.024em;font-size:22px;line-height:1.18;margin:22px 0 12px}
+    .service p{color:var(--muted);font-size:13.5px;line-height:1.7;margin:0}
+    .clients-section{padding-bottom:83px}
+    .clients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:29px}
+    .client{padding:20px 19px;min-height:87px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid #e5e3dc;text-decoration:none;transition:border-color .2s ease,background .2s ease}
+    .client:hover{border-color:#ad9576;background:#fffefa}
+    .client span{font-weight:650;font-size:14px;line-height:1.4}
+    .client svg{width:16px;height:16px;stroke:var(--accent);flex-shrink:0}
+    .footer{border-top:1px solid var(--line);padding:25px 0 33px;display:flex;gap:25px;justify-content:space-between;align-items:flex-start}
+    .footer .copyright{font-size:12px;font-weight:600;white-space:nowrap}
+    .footer .note{font-size:11px;color:var(--muted);text-align:right;max-width:600px;line-height:1.65;margin:0}
+    @media(max-width:1000px){
+      .shell{padding:0 25px}
+      .hero{gap:5%;padding-top:50px;padding-bottom:75px}
+      h1{font-size:clamp(41px,5.4vw,62px)}
+      .section-heading{grid-template-columns:150px 1fr}
+      .services{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:25px}
+      .service:nth-child(2){margin-right:0;border-right:0}
+      .service:nth-child(3),.service:nth-child(4){border-top:1px solid var(--line)}
+      .clients{grid-template-columns:repeat(2,minmax(0,1fr))}
+    }
+    @media(max-width:680px){
+      .shell{padding:0 21px}
+      .header{height:76px}
+      .header-side{display:none}
+      .monogram{width:41px;height:41px}
+      .hero{display:flex;flex-direction:column;align-items:stretch;gap:35px;padding-top:47px;padding-bottom:59px}
+      .hero-text{order:1}
+      h1{font-size:clamp(41px,10vw,61px)}
+      .hero-lead{margin-top:21px;font-size:23px}
+      .hero-copy{margin-top:14px;margin-bottom:23px;font-size:14.5px}
+      .whatsapp{width:100%;min-height:57px}
+      .hero-image{order:2;aspect-ratio:1.05/1;max-height:420px}
+      .hero-image img{object-position:50% 24%}
+      .photo-label strong{font-size:44px}
+      .section{padding:45px 0 56px}
+      .section-heading{display:block;margin-bottom:29px}
+      .kicker{margin:0 0 15px}
+      h2{font-size:33px}
+      .services{grid-template-columns:1fr;row-gap:0}
+      .service,.service:nth-child(2),.service:nth-child(3),.service:nth-child(4){margin:0;border-right:0;border-top:1px solid var(--line);padding:21px 0 22px}
+      .service:first-child{border-top:0}
+      h3{margin:10px 0 6px;font-size:22px}
+      .service p{font-size:14px}
+      .clients{grid-template-columns:1fr;gap:9px}
+      .client{min-height:68px;padding:15px 17px}
+      .clients-section{padding-bottom:55px}
+      .footer{display:block;padding-top:22px;padding-bottom:24px}
+      .footer .copyright{white-space:normal}
+      .footer .note{text-align:left;margin:10px 0 0}
+    }
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .whatsapp,.client{transition:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="header" aria-label="Identidad profesional">
+      <div class="identity">
+        <span class="monogram" aria-hidden="true">JA</span>
+        <span class="identity-name">
+          JHON ATEHORTÚA
+          <span class="identity-role">Maestro albañil</span>
+        </span>
+      </div>
+      <span class="header-side">Construcción &amp; oficio</span>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="jhon">
+        <div class="hero-text">
+          <p class="eyebrow">Experiencia que construye</p>
+          <h1 id="jhon">
+            <span>Jhon de Jesús</span>
+            <span>Atehortúa Orrego</span>
+          </h1>
+          <p class="hero-lead">La experiencia se ve<br>en cada obra.</p>
+          <p class="hero-copy">
+            Construcción, fontanería y asesoría para hacer realidad
+            tu proyecto, con atención personal y más de cinco décadas de oficio.
+          </p>
+          <a class="whatsapp"
+            href="https://wa.me/573011972912?text=Hola%20Jhon%2C%20quisiera%20consultarte%20sobre%20un%20trabajo%20de%20construcci%C3%B3n."
+            target="_blank" rel="noopener noreferrer"
+            aria-label="Hablar con Jhon por WhatsApp al +57 301 197 2912">
+            <svg viewBox="0 0 24 24" fill="none"
+                 xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20.2 11.7a8.2 8.2 0 0 1-12 7.2L4 20l1.2-4a8.2 8.2 0 1 1 15-4.3Z"
+                    stroke="currentColor" stroke-width="1.7"
+                    stroke-linejoin="round"/>
+              <path d="M9.3 8.4c-.25-.54-.5-.54-.75-.54-.2 0-.44 0-.67.02-.24.02-.63.22-.96.58-.32.36-1.24 1.21-1.24 2.96 0 1.74 1.28 3.42 1.46 3.66.18.23 2.5 4 6.13 5.45.51.2.92.31 1.24.4.53.17 1.02.15 1.4.09.43-.06 1.33-.54 1.51-1.06.19-.51.19-.95.13-1.05-.07-.11-.24-.18-.5-.31-.27-.13-1.6-.79-1.85-.88-.25-.09-.43-.13-.62.13-.18.27-.7.89-.86 1.07-.16.18-.32.2-.59.07-.27-.13-1.12-.41-2.13-1.32-.78-.69-1.31-1.54-1.46-1.81-.16-.26-.02-.41.12-.54.12-.12.27-.31.4-.47.13-.16.17-.27.27-.45.09-.18.04-.34-.02-.47-.07-.14-.61-1.49-.85-2.03Z"
+                    fill="currentColor" transform="translate(1.85 1.4) scale(.74)"/>
+            </svg>
+            Hablar con Jhon por WhatsApp
+          </a>
+        </div>
+        <div class="hero-image">
+          <img src="foto-jhon.webp" alt="Retrato profesional de Jhon de Jesús Atehortúa Orrego" width="500" height="667" fetchpriority="high">
+          <div class="photo-label" aria-label="Más de 50 años de experiencia">
+            <strong>50+</strong>
+            <small>Años de<br>experiencia</small>
+          </div>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="servicios">
+        <div class="section-heading">
+          <p class="kicker">Servicios</p>
+          <h2 id="servicios">Soluciones para cada etapa de tu obra.</h2>
+        </div>
+        <div class="services">
+          <article class="service">
+            <span class="service-index">01</span>
+            <h3>Construcción integral</h3>
+            <p>Construcción y adecuación de inmuebles, de inicio a entrega,
+              con ejecución conforme a los planos y la dirección técnica correspondiente.</p>
+          </article>
+          <article class="service">
+            <span class="service-index">02</span>
+            <h3>Fontanería</h3>
+            <p>Instalación, mantenimiento y reparación de redes hidráulicas,
+              sanitarias y sistemas de desagüe.</p>
+          </article>
+          <article class="service">
+            <span class="service-index">03</span>
+            <h3>Planos conceptuales</h3>
+            <p>Bocetos y propuestas preliminares para visualizar espacios
+              y definir las ideas de tu proyecto.</p>
+          </article>
+          <article class="service">
+            <span class="service-index">04</span>
+            <h3>Presupuestos y asesoría</h3>
+            <p>Estimación de materiales y costos, acompañamiento,
+              asesoría y consultoría práctica de obra.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section clients-section" aria-labelledby="clientes">
+        <div class="section-heading">
+          <p class="kicker">Trayectoria</p>
+          <h2 id="clientes">Clientes y proyectos con los que ha trabajado.</h2>
+        </div>
+        <div class="clients">
+          <a class="client" href="https://neideraj.github.io/quanthashlab/"
+             target="_blank" rel="noopener noreferrer">
+            <span>QuantHashLab</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 19 19 5M8 5h11v11" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="client" href="https://www.consultoriopsicologicosanarte.com/"
+             target="_blank" rel="noopener noreferrer">
+            <span>Consultorio Psicológico Sanarte</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 19 19 5M8 5h11v11" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="client" href="https://www.instagram.com/centroestetico.angelesbellos"
+             target="_blank" rel="noopener noreferrer">
+            <span>Centro Estético Ángeles Bellos</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 19 19 5M8 5h11v11" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="client" href="https://mentesanakaty.github.io/MenteSanaConKaty.github.io/"
+             target="_blank" rel="noopener noreferrer">
+            <span>Mente Sana con Katy</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 19 19 5M8 5h11v11" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="client" href="https://fraternidadadonay.com/"
+             target="_blank" rel="noopener noreferrer">
+            <span>Fraternidad Adonay</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 19 19 5M8 5h11v11" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span class="copyright">© 2026 Jhon de Jesús Atehortúa Orrego</span>
+      <p class="note">Los planos conceptuales y la asesoría de obra no sustituyen
+        diseños profesionales, licencias ni las responsabilidades de
+        los profesionales habilitados cuando sean exigibles.</p>
+    </footer>
+  </div>
+</body>
+</html>
